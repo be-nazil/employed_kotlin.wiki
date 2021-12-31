@@ -19,3 +19,9 @@ Here is the overview of the application.
 
 ##Attendance Details
 ![Attendance Details](https://github.com/be-nazil/employed_kotlin/blob/master/Screenshot_2021-12-30-19-57-20-405_com.nb.employed.jpg)
+
+
+##FireBase Realtime DB
+![FireBase Realtime DB](https://github.com/be-nazil/employed_kotlin/blob/master/firebase.png)
+
+
